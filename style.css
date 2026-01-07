@@ -1,0 +1,67 @@
+/* 1. Configuración General: Limpieza y Fuente */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* Color suave para no cansar la vista */
+    color: #2d3748;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+/* 2. El Contenedor de búsqueda */
+.search-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave para dar profundidad */
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* 3. Input y Botón: Tamaño grande para facilitar el clic */
+input {
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 2px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4299e1; /* Resalte azul cuando se escribe */
+}
+
+button {
+    background-color: #48bb78; /* Verde: Acción positiva */
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #38a169;
+}
+
+/* 4. Tarjeta de Resultado: Donde aparece el país */
+#resultado {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    min-width: 300px;
+    text-align: center;
+}
+
+#resultado img {
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    margin-top: 10px;
+}
