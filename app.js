@@ -20,7 +20,6 @@ async function buscar() {
 
         caja.innerHTML = `
             <h3>${pais.name.common}</h3>
-            <h4>${pais.name.nativeName.spa.official}</h4>
             <img src="${pais.coatOfArms.png}" width="70" alt="Escudo">
             <img src="${pais.flags.png}" width="100" alt="Bandera">
             <p>Población: ${pais.population}</p>
